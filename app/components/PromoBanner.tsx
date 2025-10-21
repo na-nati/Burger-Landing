@@ -12,7 +12,7 @@ export default function PromoBanner() {
             <h2 className="text-6xl md:text-7xl font-extrabold leading-none">50% OFF</h2>
           </div>
           
-          <p className="text-xl md:text-2xl my-3">On Your 2 Order's</p>
+          <p className="text-xl md:text-2xl my-3">{"On Your 2 Order's"}</p>
           
           <button className="bg-white text-orange-600 font-bold py-3 px-10 rounded-full hover:bg-orange-100 transition text-lg">
             Order Now
