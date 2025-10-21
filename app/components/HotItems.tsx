@@ -24,7 +24,7 @@ const products = [
 
 export default function HotItems() {
   return (
-    <section className="bg-orange-50 py-16 text-center px-6">
+    <section className="bg-[linear-gradient(to_right,#FFAF68,#FFCDA2)] py-16 text-center px-6">
       <h3 className="text-orange-600 font-bold text-sm mb-2">— HOT ITEMS —</h3>
       <p className="text-gray-600 max-w-xl mx-auto mb-12">
         LOCALLY SOURCED, ORGANIC INGREDIENTS FOR A FRESH AND ECO-FRIENDLY EXPERIENCE
@@ -53,7 +53,7 @@ export default function HotItems() {
             <p className="text-white text-sm mb-6">{item.price}</p>
 
             {/* Bottom-right cut shape and cart icon */}
-            <div className="absolute bottom-0 left-0 bg-orange-50 w-55 h-10  flex items-center justify-center">
+            <div className="absolute bottom-0 left-0 bg-[linear-gradient(to_right,#FFAF68,#FFCDA2)] w-55 h-10  flex items-center justify-center rounded-tr-3xl">
               <FaShoppingBag className="text-white" />
             </div>
             

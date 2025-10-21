@@ -3,7 +3,7 @@ import Image from 'next/image';
 
 export default function HeroSection() {
   return (
-    <div className="bg-orange-100 min-h-screen">
+    <div className="bg-[linear-gradient(to_right,#FFAF68,#FFCDA2)] min-h-screen">
 
       {/* Main Content */}
       <section className="flex flex-col md:flex-row justify-between items-center px-6 py-8 md:px-10 md:py-16">
@@ -53,7 +53,7 @@ export default function HeroSection() {
         <div className="flex-1 relative mt-12 md:mt-0 flex justify-center">
           {/* Curved Background */}
           <div 
-            className="absolute top-1/2 left-1/2 right-0 transform -translate-x-1/2 -translate-y-1/2 bg-orange-400 w-full h-[110%]"
+            className="absolute top-1/2 left-1/2 right-0 transform -translate-x-1/2 -translate-y-1/2 bg-orange-400 w-full h-[130%]"
             style={{
               borderRadius: '0 20% 0 65%',
               clipPath: 'ellipse(70% 70% at 50% 50%)'
